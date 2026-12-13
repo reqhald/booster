@@ -13,6 +13,6 @@ jobs:
       actions: write
     steps:
       - name: Update mirror
-        uses: projg2/golang-dist-mirror-action@v1
+        uses: projg2/golang-dist-mirror-action@b895c654b8ec24ebf3c9298d4bd7e2b5b8d0d4e5
         with:
           token: ${{ secrets.PUSH_TOKEN }}
